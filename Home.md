@@ -9,10 +9,11 @@ For those interested in AllJoyn, we welcome volunteer assistance to participate 
 ## AllJoyn Repositories
 All of the project's repositories from the days of AllSeen Alliance are available in github.com/alljoyn - however many of these are of only historical interest.  The repositories listed below are the most important ones for building the Core of AllJoyn's standard and thin core libraries.  Also the work of the Common Data Models project is of interest for data model interactions with the work that is on-going in the Open Connectivity Foundation, for the bridging task group of OCF, and the Data Model Work Group of OCF.
 
-1. AllJoyn Standard Core
-1. AllJoyn TCL (thin core library)
-1. AllJoyn.js - a library to do AllJoyn projects in Javascript
-1. AllJoyn Core Security
+1. AllJoyn Standard Core - [Core AllJoyn](https://github.com/alljoyn/core-alljoyn)
+1. AllJoyn TCL (thin core library) - [Core - Thin Core Library](https://github.com/alljoyn/core-ajtcl)
+1. AllJoyn.js - a library to do AllJoyn projects in Javascript - [AllJoyn.js project](https://github.com/alljoyn/core-alljoyn-js)
+1. AllJoyn Core Security Manager - [Security 2.0 Manager Project](https://github.com/alljoyn/core-securitymgr)
+1. Common Data Models - [Core Common Data Models](https://github.com/alljoyn/cdm)
 
 
 
