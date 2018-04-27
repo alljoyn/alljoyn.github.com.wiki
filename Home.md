@@ -16,7 +16,7 @@ All of the project's repositories from the days of AllSeen Alliance are availabl
 1. Common Data Models - [Core Common Data Models](https://github.com/alljoyn/cdm)
 
 ## AllJoyn Documentation
-The former AllJoyn documentation site was very outdated and many links were broken after the merger with OCF. But, all of the original documentation is still present in the "Extras-Webdocs" repository of the AllJoyn GitHub at the following link [AllJoyn extras-webdocs](https://github.com/alljoyn/extras-webdocs)  There is a way to build the web-docs from the markdown pages and the embedded graphics diagrams, however these are not currently built and posted as many links would need to be updated.  Still you can find quite a bit of readable documentation in this repository by browsing through the source pages, most of which are in Markdown. GitHub naturally previews these as you browse.
+The former AllJoyn documentation site was very outdated and many links were broken after the merger with OCF. But, all of the original documentation is still present in the "Extras-Webdocs" repository of the AllJoyn GitHub at the following link [AllJoyn extras-webdocs](https://github.com/alljoyn/extras-webdocs).  There is a way to build the web-docs from the markdown pages and the embedded graphics diagrams, however these are not currently built and posted as many links would need to be updated.  Still you can find quite a bit of readable documentation in this repository by browsing through the source pages, most of which are in Markdown. GitHub naturally previews these as you browse.
 
 AllJoyn - a top-level overview - [AllJoyn System Description Page (top level only)](https://github.com/alljoyn/extras-webdocs/blob/master/docs/learn/core/system-description/index.md)
 
